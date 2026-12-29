@@ -1,8 +1,5 @@
 # BTK Akademi — C++ Öğrenme Örnekleri
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 Bu depo, [BTK Akademi](https://www.btkakademi.gov.tr/) üzerindeki **C++ ile Programlamaya Giriş** eğitimi kapsamında hazırlanmış çalışma notları ve örnekler için kullanılmaktadır.
 
 ## Depo durumu
